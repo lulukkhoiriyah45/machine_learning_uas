@@ -1,0 +1,6 @@
+Algoritma,Accuracy (%),Macro F1 (%)
+SVM,69.02,61.37
+Random Forest,65.69,59.01
+Extra Trees,63.7,57.26
+KNN,66.38,55.67
+Logistic Regression,58.83,54.75

@@ -1,0 +1,5 @@
+Model,Accuracy,Macro F1
+SVM Standar,67.03,56.54
+SVM Optimasi,63.74,58.49
+SVM + SMOTE,60.44,58.09
+Random Forest Optimasi,68.13,58.51
